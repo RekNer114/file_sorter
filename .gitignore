@@ -1,0 +1,4 @@
+__pycache__/
+.env
+todo
+requirements.txt
